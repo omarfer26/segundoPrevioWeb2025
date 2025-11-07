@@ -3,11 +3,7 @@ package com.ufps.prueba.entities;
 import java.time.LocalDate;
 
 import jakarta.persistence.*;
-import lombok.Getter;
-import lombok.Setter;
 
-@Getter
-@Setter
 @Entity
 @Table(name = "solicitud")
 public class solicitud {
@@ -37,4 +33,68 @@ public class solicitud {
     private String radicado;
 
     private Double valor;
+
+    public Integer getId() {
+        return id;
+    }
+
+    public void setId(Integer id) {
+        this.id = id;
+    }
+
+    public LocalDate getFecha() {
+        return fecha;
+    }
+
+    public void setFecha(LocalDate fecha) {
+        this.fecha = fecha;
+    }
+
+    public persona getSolicitante() {
+        return solicitante;
+    }
+
+    public void setSolicitante(persona solicitante) {
+        this.solicitante = solicitante;
+    }
+
+    public persona getCodeudor() {
+        return codeudor;
+    }
+
+    public void setCodeudor(persona codeudor) {
+        this.codeudor = codeudor;
+    }
+
+    public estado getEstado() {
+        return estado;
+    }
+
+    public void setEstado(estado estado) {
+        this.estado = estado;
+    }
+
+    public String getObservacion() {
+        return observacion;
+    }
+
+    public void setObservacion(String observacion) {
+        this.observacion = observacion;
+    }
+
+    public String getRadicado() {
+        return radicado;
+    }
+
+    public void setRadicado(String radicado) {
+        this.radicado = radicado;
+    }
+
+    public Double getValor() {
+        return valor;
+    }
+
+    public void setValor(Double valor) {
+        this.valor = valor;
+    }
 }

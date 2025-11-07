@@ -1,13 +1,7 @@
 package com.ufps.prueba.entities;
 
-import java.time.LocalDate;
-
 import jakarta.persistence.*;
-import lombok.Getter;
-import lombok.Setter;
 
-@Getter
-@Setter
 @Entity
 @Table(name = "validacion")
 public class validacion {
@@ -28,4 +22,44 @@ public class validacion {
 
     @Column(length = 50)
     private String email;
+
+    public Integer getId() {
+        return id;
+    }
+
+    public void setId(Integer id) {
+        this.id = id;
+    }
+
+    public String getCodigo() {
+        return codigo;
+    }
+
+    public void setCodigo(String codigo) {
+        this.codigo = codigo;
+    }
+
+    public String getToken() {
+        return token;
+    }
+
+    public void setToken(String token) {
+        this.token = token;
+    }
+
+    public solicitud getSolicitud() {
+        return solicitud;
+    }
+
+    public void setSolicitud(solicitud solicitud) {
+        this.solicitud = solicitud;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
 }

@@ -2,6 +2,7 @@ package com.ufps.prueba.services;
 
 import org.springframework.stereotype.Service;
 
+import com.ufps.prueba.dto.solicitudDTO;
 import com.ufps.prueba.dto.solicitudRegistroDTO;
 import com.ufps.prueba.entities.estado;
 import com.ufps.prueba.entities.persona;
@@ -25,8 +26,8 @@ public class solicitudServices {
 
     public solicitud registrarSolicitud(solicitudRegistroDTO dto) {
 
-        persona solicitante = personaService.obtenerPorId(dto.solicitanteId());
-        persona codeudor    = personaService.obtenerPorId(dto.codeudorId());
+        persona solicitante = personaService.buscarPorId(dto.solicitanteId());
+        persona codeudor    = personaService.buscarPorId(dto.codeudorId());
 
         if (solicitante.getId().equals(codeudor.getId())) {
             throw new RuntimeException("Solicitante y codeudor no pueden ser iguales");
@@ -50,7 +51,7 @@ public class solicitudServices {
     public List<solicitudDTO> listar() {
         return repo.findAll()
                 .stream()
-                .map(s -> new SolicitudDTO(
+                .map(s -> new solicitudDTO(
                         s.getId(),
                         s.getFecha(),
                         s.getSolicitante().getNombre(),
