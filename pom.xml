@@ -12,7 +12,7 @@
 	<artifactId>segundoPrevioWeb2025</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>segundoPrevioWeb2025</name>
-	<description>bicho de trabajo que nos puso el profe rene, como lo respeto profe rene me cae muy bien si esta viendo esto hola profe como esta, si puede hacer un commit saludandome se lo agradeceria pero solo si ve esto</description>
+	<description>previo que nos puso el profe rene, como lo respeto profe rene me cae muy bien si esta viendo esto hola profe como esta, si puede hacer un commit saludandome se lo agradeceria pero solo si ve esto</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -42,6 +42,10 @@
 			<optional>true</optional>
 		</dependency>
 		<dependency>
+		    <groupId>org.springframework.boot</groupId>
+		    <artifactId>spring-boot-starter-mail</artifactId>
+		</dependency>
+		<dependency>
 			<groupId>org.projectlombok</groupId>
 			<artifactId>lombok</artifactId>
 			<optional>true</optional>
@@ -50,11 +54,6 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>com.prueba</groupId>
-			<artifactId>actividadWeb2</artifactId>
-			<version>0.0.1-SNAPSHOT</version>
 		</dependency>
 	</dependencies>
 
